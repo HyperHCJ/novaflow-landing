@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaFlow — Ship Faster, Together</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Nova<span>Flow</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta" class="btn btn-sm">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="badge">v2.0 Now Available</span>
+        <h1>Build and ship products without the friction.</h1>
+        <p class="subtitle">
+          NovaFlow brings your tasks, deployments, and team updates into one fast, distraction-free workspace.
+        </p>
+        <div class="hero-actions">
+          <a href="#cta" class="btn btn-primary">Start Free Trial</a>
+          <a href="#features" class="btn btn-secondary">Explore Features</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Everything you need to move fast</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Instant Workflows</h3>
+            <p>Automate repetitive handoffs with zero-config triggers and real-time status updates.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🔒</div>
+            <h3>Built-in Security</h3>
+            <p>Role-based permissions, audit logs, and encrypted secrets out of the box.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📊</div>
+            <h3>Clear Insights</h3>
+            <p>Track velocity, bottlenecks, and release health without digging through spreadsheets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">How it works</h2>
+        <div class="grid-3">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Connect your repo</h3>
+            <p>Link GitHub in one click and import your existing branches and issues.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Define your pipeline</h3>
+            <p>Pick a template or customize stages for review, testing, and release.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Ship with confidence</h3>
+            <p>Every merge triggers automated checks and keeps your whole team in sync.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Simple, transparent pricing</h2>
+        <div class="grid-2 pricing-grid">
+          <article class="card pricing-card">
+            <h3>Starter</h3>
+            <p class="price">$0<span>/month</span></p>
+            <p class="muted">For solo builders and side projects.</p>
+            <ul>
+              <li>Up to 3 active projects</li>
+              <li>Unlimited public repositories</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#cta" class="btn btn-secondary btn-block">Get Started Free</a>
+          </article>
+          <article class="card pricing-card featured">
+            <span class="badge">Most Popular</span>
+            <h3>Pro</h3>
+            <p class="price">$19<span>/month</span></p>
+            <p class="muted">For growing teams shipping daily.</p>
+            <ul>
+              <li>Unlimited projects &amp; private repos</li>
+              <li>Automated release pipelines</li>
+              <li>Priority email &amp; chat support</li>
+            </ul>
+            <a href="#cta" class="btn btn-primary btn-block">Start 14-Day Trial</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container faq-container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I switch plans anytime?</button>
+          <div class="faq-answer">
+            <p>Yes. You can upgrade, downgrade, or cancel your subscription at any time with no lock-in.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Does NovaFlow work with GitHub?</button>
+          <div class="faq-answer">
+            <p>Yes, GitHub integration is built in—connect your repositories in seconds.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Is there a free tier?</button>
+          <div class="faq-answer">
+            <p>Yes, our Starter plan is free forever for solo builders and open-source projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="section cta-section">
+      <div class="container cta-inner">
+        <h2>Ready to streamline your workflow?</h2>
+        <p class="subtitle">Join thousands of builders shipping faster with NovaFlow.</p>
+        <form id="waitlist-form" class="cta-form">
+          <input type="email" id="email-input" placeholder="you@example.com" required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary">Request Access</button>
+        </form>
+        <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> NovaFlow. Built with care.</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
